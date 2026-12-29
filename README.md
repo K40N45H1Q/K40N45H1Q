@@ -1,0 +1,3 @@
+# Full-stack Developer
+
+Full-stack Developer with Python as my primary programming language. Experienced in building backend services, REST APIs, asynchronous Telegram bots, and automation tools using FastAPI, Flask, aiogram, and SQLAlchemy. I also develop web applications with TypeScript, React, and Next.js. My experience includes PostgreSQL, Supabase, third-party API and payment integrations, background processing, and CI/CD. I also work with Rust and Go, including system-level components for cryptocurrency wallets and DevOps tools. Additionally, I have a strong interest in application security, hands-on experience building security-focused wallet features, and practical security lab experience through Hack The Box Academy.
